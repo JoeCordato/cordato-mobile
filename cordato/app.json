@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Cordato & Company",
+    "slug": "cordato",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A1628"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.cordatoandcompany.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Use Face ID to securely access your financial data",
+        "NSCameraUsageDescription": "Used to scan documents",
+        "NSPhotoLibraryUsageDescription": "Used to attach receipts"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A1628"
+      },
+      "package": "com.cordatoandcompany.app",
+      "versionCode": 1,
+      "permissions": [
+        "USE_FINGERPRINT",
+        "USE_BIOMETRIC"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-font",
+        { "fonts": [] }
+      ]
+    ],
+    "scheme": "cordato",
+    "extra": {
+      "clerkPublishableKey": "pk_live_Y2xlcmsuY29yZGF0b2FuZGNvbXBhbnkuY29tJA",
+      "plaidClientId": "YOUR_PLAID_CLIENT_ID",
+      "plaidSecret": "YOUR_PLAID_SECRET",
+      "plaidEnv": "sandbox",
+      "eas": {
+        "projectId": "YOUR_EAS_PROJECT_ID"
+      }
+    }
+  }
+}
